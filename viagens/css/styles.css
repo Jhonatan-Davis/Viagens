@@ -1,0 +1,114 @@
+:root {
+    --cor-header: #0000CD;  
+    --cor-destaque: #FF8C00;
+    --cor-agua: #00A896;
+    --cor-fundo: #FAF5E9;
+    --cor-texto: #2C3E50; 
+    --cor-texto-header: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: #333333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--cor-header);
+    color: var(--cor-texto-header);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+header h3 {
+    font-size: 32px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--cor-texto-header);
+    padding: 10px 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--cor-destaque);
+}
+
+h1 {
+    color: var(--cor-agua);
+    text-align: center;
+    padding: 30px 20px 10px;
+}
+
+h2 {
+    color: var(--cor-agua);
+    margin-bottom: 15px;
+}
+
+.intro-text {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 18px;
+}
+
+/* Layout dos Cards */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 25px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: var(--cor-texto);
+}
+
+.call-to-action {
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+
+.btn-viagem {
+    background-color: var(--cor-destaque); 
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block; 
+    transition: background-color 0.3s;
+}
+
+.btn-viagem:hover {
+    background-color: #E67E22; 
+}
